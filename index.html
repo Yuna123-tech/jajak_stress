@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>스트레스 훨훨 날려버리기</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+        }
+        .card {
+            background-color: white;
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            transition: transform 0.3s ease-in-out;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .example-btn {
+            transition: all 0.2s ease-in-out;
+        }
+        .example-text {
+            transition: opacity 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-sky-50 text-gray-800">
+
+    <div class="container mx-auto p-4 sm:p-6 md:p-8 max-w-4xl">
+        
+        <!-- 제목 -->
+        <header class="text-center mb-10">
+            <h1 class="text-4xl sm:text-5xl font-bold text-sky-600 mb-2">스트레스 끙끙 앓지 말고 💨</h1>
+            <p class="text-2xl sm:text-3xl font-bold text-sky-500">훨훨 날려버리자!</p>
+        </header>
+
+        <!-- 1. 스트레스란? -->
+        <section class="card mb-8">
+            <h2 class="text-2xl font-bold mb-4 text-orange-500">😮 스트레스가 뭐예요?</h2>
+            <p class="text-base leading-relaxed">
+                마음이 힘들고 답답한 느낌, 바로 '스트레스'예요. 마치 풍선에 바람을 너무 많이 넣으면 터질 것처럼, 우리 마음에 걱정이나 화나는 감정이 가득 차면 힘들어요. 하지만 괜찮아요! 풍선에 바람을 빼주면 되듯이, 우리 마음속 스트레스도 비워낼 수 있답니다.
+            </p>
+        </section>
+
+        <!-- 2. 스트레스 해소법 -->
+        <section class="card mb-8">
+            <h2 class="text-2xl font-bold mb-4 text-green-500">✨ 스트레스를 날려버리는 방법들!</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-center">
+                <div class="bg-green-100 p-4 rounded-lg">💬 믿을 수 있는 어른이나 친구에게 이야기하기</div>
+                <div class="bg-yellow-100 p-4 rounded-lg">🏃‍♂️ 신나게 뛰어놀거나 운동하기</div>
+                <div class="bg-blue-100 p-4 rounded-lg">😮‍💨 숨을 천천히 깊게 쉬어보기</div>
+                <div class="bg-purple-100 p-4 rounded-lg">✍️ 내 마음을 솔직하게 글로 써보기</div>
+            </div>
+            <p class="mt-6 text-center text-lg font-semibold text-purple-600">
+                이 중에서 '글로 마음 표현하기'는 정말 중요하고 좋은 방법이에요!
+            </p>
+        </section>
+        
+        <!-- 3. 글로 표출하기 -->
+        <section class="card mb-8 bg-purple-50">
+            <h2 class="text-2xl font-bold mb-4 text-purple-600">✍️ 왜 글로 쓰는 게 좋을까요?</h2>
+            <p class="text-base leading-relaxed mb-4">
+                마음속에만 담아두면 부정적인 감정은 점점 커져요. 하지만 글로 내 감정을 솔직하게 적다 보면, 마치 마음속에 있던 무거운 돌멩이를 밖으로 꺼내는 것 같아요. 머릿속이 정리되고 마음이 한결 가벼워진답니다. 누가 볼까 걱정하지 말고, 나만 보는 비밀 일기라고 생각하고 편하게 써보세요!
+            </p>
+            <div class="bg-white p-6 rounded-lg border-2 border-purple-200">
+                <h3 class="text-xl font-bold text-purple-700 mb-3">✏️ 이렇게 해봐요: "화가 났던 순간, 속마음 그대로 적어보기"</h3>
+                <p class="text-base">
+                    최근에 화나거나 속상했던 일을 떠올려보세요. 그리고 그때의 내 마음을 아무도 신경 쓰지 말고 솔직하게 다 적어보는 거예요. 맞춤법이나 글씨체는 중요하지 않아요. 내 마음을 꺼내놓는 게 가장 중요해요!
+                </p>
+            </div>
+        </section>
+
+        <!-- 4. 예시 -->
+        <section class="card mb-8">
+            <h2 class="text-2xl font-bold mb-4 text-teal-500">👀 다양한 상황의 예시를 살펴봐요!</h2>
+            <p class="text-center mb-4 text-gray-600">아래 버튼을 눌러서 다른 친구들은 어떻게 마음을 표현했는지 구경해봐요.</p>
+            
+            <!-- 상황 선택 버튼 -->
+            <div id="example-buttons" class="flex flex-wrap justify-center gap-2 sm:gap-4 mb-6">
+                <button class="example-btn py-2 px-4 rounded-full font-semibold" data-target="ex1">#친구가 미울 때</button>
+                <button class="example-btn py-2 px-4 rounded-full font-semibold" data-target="ex2">#억울하고 속상할 때</button>
+                <button class="example-btn py-2 px-4 rounded-full font-semibold" data-target="ex3">#시험 때문에 슬플 때</button>
+                <button class="example-btn py-2 px-4 rounded-full font-semibold" data-target="ex4">#나만 빼고 놀 때</button>
+                <button class="example-btn py-2 px-4 rounded-full font-semibold" data-target="ex5">#동생이랑 싸웠을 때</button>
+            </div>
+            
+            <!-- 예시 글이 보이는 곳 -->
+            <div id="example-content">
+                <!-- 예시 1: 친구 관계 -->
+                <div id="ex1" class="example-text bg-gray-100 p-6 rounded-lg border border-gray-200">
+                    <p class="text-base leading-relaxed">
+                        <strong>제목: 진짜 너무 화나!</strong><br><br>
+                        오늘 민준이가 내 지우개를 말도 없이 가져가서 썼다. 내가 달라고 하니까 "잠깐만"이라고 하고 계속 썼다. 너무 화가 나서 소리 지를 뻔했다. 내 물건인데 왜 마음대로 쓰는 거지? 진짜 기분 나빴다. 돌려받았을 때 지우개에 까만 때가 잔뜩 묻어 있어서 더 속상했다. 다음부터는 꼭 먼저 물어보고 가져갔으면 좋겠다. 지금도 생각하니까 짜증 난다. 흥!
+                    </p>
+                </div>
+                <!-- 예시 2: 억울함 -->
+                <div id="ex2" class="example-text hidden bg-gray-100 p-6 rounded-lg border border-gray-200">
+                    <p class="text-base leading-relaxed">
+                        <strong>제목: 내가 안 그랬는데...</strong><br><br>
+                        동생이 아끼는 로봇 팔을 부러뜨렸다. 그런데 엄마는 내가 그런 줄 알고 나만 혼내셨다. 동생이 그랬다고 말해도 믿어주지 않았다. 너무 억울해서 눈물이 났다. 내 말은 왜 안 믿어주는 걸까? 가슴이 답답하고 너무 속상하다. 방에 들어와서 이 글을 쓰는데도 자꾸 눈물이 난다.
+                    </p>
+                </div>
+                <!-- 예시 3: 학업 스트레스 -->
+                <div id="ex3" class="example-text hidden bg-gray-100 p-6 rounded-lg border border-gray-200">
+                    <p class="text-base leading-relaxed">
+                        <strong>제목: 수학 시험 미워</strong><br><br>
+                        오늘 본 수학 시험을 망쳤다. 아는 문제도 실수해서 틀렸다. 점수를 보고 나니 갑자기 힘이 쭉 빠졌다. 나는 왜 이렇게 수학을 못할까? 엄마 아빠한테 시험지를 보여드릴 생각만 해도 심장이 쿵쾅거린다. "괜찮아"라고 말해주셨으면 좋겠다. 오늘은 그냥 아무것도 하기 싫다.
+                    </p>
+                </div>
+                <!-- 예시 4: 소외감 -->
+                <div id="ex4" class="example-text hidden bg-gray-100 p-6 rounded-lg border border-gray-200">
+                    <p class="text-base leading-relaxed">
+                        <strong>제목: 나만 투명인간인가?</strong><br><br>
+                        오늘 점심시간에 수아랑 지민이가 자기들끼리만 놀았다. 내가 같이 놀자고 했는데 못 들은 척하고 둘이서만 웃고 떠들었다. 꼭 나만 투명인간이 된 것 같아서 너무 서운했다. 내가 뭘 잘못한 걸까? 속상해서 그냥 교실에 혼자 앉아 있었다.
+                    </p>
+                </div>
+                <!-- 예시 5: 형제자매 다툼 -->
+                <div id="ex5" class="example-text hidden bg-gray-100 p-6 rounded-lg border border-gray-200">
+                    <p class="text-base leading-relaxed">
+                        <strong>제목: 동생은 정말 미워!</strong><br><br>
+                        내 허락도 없이 동생이 내 색연필을 다 썼다. 그것도 제일 아끼는 노란색을 잃어버렸다. 너무 화가 나서 동생한테 소리쳤더니 동생이 울어버렸다. 엄마는 나한테 동생한테 잘해주라고만 하신다. 내 마음은 하나도 모르고... 정말 짜증 나고 억울하다.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. 마음 탐험 미션! -->
+        <section class="card bg-blue-50 border-4 border-dashed border-blue-300">
+            <h2 class="text-2xl font-bold mb-4 text-blue-600 text-center">💌 비밀 마음 탐험 미션!</h2>
+            <p class="text-center mb-6 text-lg">
+                자, 이제 '자작자작'에 들어가서 용감한 마음 탐험가가 되어볼 시간이에요! <br> 아래 질문들을 보며 최근 속상했던 일에 대해 솔직하게 글을 써보세요.
+            </p>
+            <div class="space-y-3 text-base bg-white p-6 rounded-lg shadow-inner">
+                <p><strong>[탐험 가이드]</strong></p>
+                <p>✅ 언제, 어디서 있었던 일인가요?</p>
+                <p>✅ 누구 때문에, 또는 무엇 때문에 속상했나요?</p>
+                <p>✅ 그때 내 마음은 어땠나요? (예: 화산이 폭발하는 것 같았어요! 🌋)</p>
+                <p>✅ 내가 진짜 하고 싶었던 말이나 행동은 무엇이었나요?</p>
+                <p>✅ 지금 내 마음은 어떤가요?</p>
+            </div>
+            <p class="mt-6 text-center font-bold text-xl text-yellow-500">
+                미션 시작! 여러분의 마음을 탐험한 용감한 탐험가에게 박수를! 👏👏
+            </p>
+        </section>
+
+    </div>
+
+    <script>
+        // 예시 보여주기/숨기기 스크립트
+        const exampleButtonsContainer = document.getElementById('example-buttons');
+        const exampleButtons = exampleButtonsContainer.querySelectorAll('.example-btn');
+        const exampleTexts = document.querySelectorAll('.example-text');
+
+        // 페이지가 처음 로드될 때 첫 번째 버튼과 예시를 활성화합니다.
+        function initializeExamples() {
+            // 첫 번째 버튼 활성화 스타일 적용
+            exampleButtons[0].classList.add('bg-teal-500', 'text-white');
+            exampleButtons[0].classList.remove('bg-gray-200', 'text-gray-700');
+            
+            // 나머지 버튼 비활성화 스타일 적용
+            for(let i = 1; i < exampleButtons.length; i++) {
+                exampleButtons[i].classList.add('bg-gray-200', 'text-gray-700');
+                exampleButtons[i].classList.remove('bg-teal-500', 'text-white');
+            }
+        }
+
+        exampleButtonsContainer.addEventListener('click', (e) => {
+            // 클릭된 요소가 버튼이 아니면 아무것도 하지 않음
+            if (!e.target.matches('.example-btn')) return;
+
+            const clickedButton = e.target;
+            const targetId = clickedButton.dataset.target;
+
+            // 모든 버튼의 활성화 스타일을 제거하고 비활성화 스타일을 추가합니다.
+            exampleButtons.forEach(btn => {
+                btn.classList.remove('bg-teal-500', 'text-white');
+                btn.classList.add('bg-gray-200', 'text-gray-700');
+            });
+
+            // 클릭된 버튼에만 활성화 스타일을 적용합니다.
+            clickedButton.classList.add('bg-teal-500', 'text-white');
+            clickedButton.classList.remove('bg-gray-200', 'text-gray-700');
+
+            // 모든 예시 텍스트를 숨깁니다.
+            exampleTexts.forEach(text => {
+                text.classList.add('hidden');
+            });
+
+            // 클릭된 버튼에 해당하는 예시 텍스트만 보여줍니다.
+            const targetText = document.getElementById(targetId);
+            if (targetText) {
+                targetText.classList.remove('hidden');
+            }
+        });
+
+        // 페이지 로드 시 초기화 함수 실행
+        document.addEventListener('DOMContentLoaded', initializeExamples);
+    </script>
+</body>
+</html>
